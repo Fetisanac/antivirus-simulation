@@ -1,0 +1,14 @@
+C:\Users\FETİ SANAÇ\Desktop\virüs\bin\Debug\net6.0-windows\AntivirusSimulasyonu.exe
+C:\Users\FETİ SANAÇ\Desktop\virüs\bin\Debug\net6.0-windows\AntivirusSimulasyonu.deps.json
+C:\Users\FETİ SANAÇ\Desktop\virüs\bin\Debug\net6.0-windows\AntivirusSimulasyonu.runtimeconfig.json
+C:\Users\FETİ SANAÇ\Desktop\virüs\bin\Debug\net6.0-windows\AntivirusSimulasyonu.dll
+C:\Users\FETİ SANAÇ\Desktop\virüs\bin\Debug\net6.0-windows\AntivirusSimulasyonu.pdb
+C:\Users\FETİ SANAÇ\Desktop\virüs\obj\Debug\net6.0-windows\AntivirusSimulasyonu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FETİ SANAÇ\Desktop\virüs\obj\Debug\net6.0-windows\AntivirusSimulasyonu.AssemblyInfoInputs.cache
+C:\Users\FETİ SANAÇ\Desktop\virüs\obj\Debug\net6.0-windows\AntivirusSimulasyonu.AssemblyInfo.cs
+C:\Users\FETİ SANAÇ\Desktop\virüs\obj\Debug\net6.0-windows\AntivirusSimulasyonu.csproj.CoreCompileInputs.cache
+C:\Users\FETİ SANAÇ\Desktop\virüs\obj\Debug\net6.0-windows\AntivirusSimulasyonu.dll
+C:\Users\FETİ SANAÇ\Desktop\virüs\obj\Debug\net6.0-windows\refint\AntivirusSimulasyonu.dll
+C:\Users\FETİ SANAÇ\Desktop\virüs\obj\Debug\net6.0-windows\AntivirusSimulasyonu.pdb
+C:\Users\FETİ SANAÇ\Desktop\virüs\obj\Debug\net6.0-windows\AntivirusSimulasyonu.genruntimeconfig.cache
+C:\Users\FETİ SANAÇ\Desktop\virüs\obj\Debug\net6.0-windows\ref\AntivirusSimulasyonu.dll
